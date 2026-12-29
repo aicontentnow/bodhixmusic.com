@@ -2,11 +2,23 @@
 
 The home for BODHI X's musical life. Static site on GitHub Pages: plain HTML and CSS, no build step. Every colour, font, mark and component comes from the BODHI X brand system (private repo aicontentnow/bodhixmusic-brand, and the BODHI X Design System artifact).
 
+## The front page (Unmasking)
+
+`index.html`, with its pictures in `front/`, its songs in `songs/` and its two data files in `data/`. No build step.
+
+- A piece posted on social: one line in `data/latest.js`. The section shows itself with the first line.
+- The public song link: `link` in `data/songs.js`.
+- The next song: a folder in `songs/` and one block in `data/songs.js`. It takes over on the Monday of its release week.
+- The song is also written into `index.html`, so the page stands without scripts. `data/songs.js` wins; when a new song has taken over for good, its words can be written in there too.
+- `front/share.jpg` is the picture shown when the address is shared: change it with the song.
+- 30 second clips only, no full song.
+- The rules below on dates, photos, sound and colors are for the older rooms, not for this page.
+
 ## What is where
 
 | Path | What |
 |---|---|
-| `index.html` | Home: the SEASØNS cover, the short bio, the four seasons, the era rooms, the socials |
+| `index.html` | Home: Unmasking, see above. The older home is in the git history before the swap |
 | `seasons/index.html` | The SEASØNS room: the code-drawn branch ring, wind, winding the year, Today and Whole year. Share-safe: no audio, no lyrics, no dates |
 | `404.html` | Page not found |
 | `assets/tokens/tokens.css` | Brand tokens, copied from the brand repo (`tokens/tokens.css`) |
@@ -67,7 +79,7 @@ The domain is registered at Spaceship (registered to 2027-10-29). Records in Spa
 
 - The domain is verified on the aicontentnow account (github.com, Settings, Pages), so nobody else can point a Pages site at it.
 - Repo Settings, Pages: deploy from `main`, root, custom domain `bodhixmusic.com`, Enforce HTTPS on. www redirects to the apex.
-- No MX records yet: there is no mailbox at the domain. Never add a wildcard (`*`) record.
+- Mail records, as read on 29 December 2026: MX mx1.spacemail.com and mx2.spacemail.com; TXT v=spf1 include:spf.spacemail.com ~all; TXT on _dmarc v=DMARC1; p=none. Never add a wildcard (`*`) record.
 - Check: https://dns.google/resolve?name=bodhixmusic.com&type=A should list the four GitHub IPs.
 
 ## Defaults taken at launch (Bodhi can change any)
@@ -78,7 +90,7 @@ The domain is registered at Spaceship (registered to 2027-10-29). Records in Spa
 - The ring is drawn in code.
 - No mailing list yet; a spot is left on the home page.
 - The repo is public (free GitHub Pages).
-- No email at the domain yet.
+- Email: the domain has mail records, see How DNS is set.
 
 ## Room pages
 
