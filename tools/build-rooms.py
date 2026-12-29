@@ -285,7 +285,7 @@ rem_html = "".join(
     for s in ["spring", "summer", "autumn", "winter"])
 rooms.append(dict(
     slug=slug, name_plain="The originals", theme_color="#FFFFFF", fonts=f_or, icons=["bandcamp", "spotify", "youtube"],
-    desc="The originals: where SEASØNS began. Written and recorded alone in Vancouver, 2006 to 2008, released as a five-disc set with a short film. Remastered in 2019.",
+    desc="The originals: SEASONS, the first time around. Written and recorded alone in Vancouver, 2006 to 2008, released as a five-disc set with a short film. Remastered in 2019.",
     og=og_image("seasons08.jpg", slug, (255, 255, 255)),
     vars='--bg:#FFFFFF;--ink:#2A2724;--ink-2:#77706A;--title:#2A2724;--accent:#5E7FB8;--on-accent:#fff;--rule:linear-gradient(90deg,#F2E68A,#9DCB8A,#EE9478,#93A9D4,#F1B27C,#B5917A,transparent);--line:rgba(42,39,36,.12);--card:#FAF8F4;--player-bg:#fff;--spine:#2A2724;--cover-shadow:0 0 0 1px rgba(0,0,0,.06),0 16px 36px rgba(0,0,0,.10);--title-font:"Libre Baskerville",serif;--label-font:"Lora",serif;--body-font:"Lora",serif;--page-bg:#fff;--h2-weight:600',
     css='''.circles{display:flex;margin:6px 0 0;flex-wrap:nowrap}.circles span{--d:clamp(42px,11vw,72px);width:var(--d);height:var(--d);border-radius:50%;background:var(--c);opacity:.85;display:grid;place-items:center;font-family:"Libre Baskerville",serif;font-size:calc(var(--d)*.5);color:#1E1C1A;margin-left:calc(var(--d)*-.18);mix-blend-mode:multiply}.circles span:first-child{margin-left:0}
@@ -296,13 +296,13 @@ h1.orig{font-size:clamp(44px,9vw,76px);font-weight:400;line-height:1.05;margin-b
 .credits{color:var(--ink-2);font-size:15px;max-width:64ch}.seed{background:#FAF8F4;border-left:4px solid #9DCB8A;padding:16px 18px;max-width:64ch}''',
     body=f'''<div class="hero">
   <figure class="cover"><img src="{cov_o[0]}" srcset="{cov_o[1]} 600w, {cov_o[0]} {cov_o[2]}w" sizes="(min-width:760px) 440px, 92vw" width="{cov_o[2]}" height="{cov_o[3]}" alt="The 2008 SEASONS cover: seven overlapping pastel circles, one letter in each."></figure>
-  <div><p class="kicker">Vancouver · 2006 to 2008</p><h1 class="orig">The originals</h1><div class="circles small" aria-hidden="true">{circles}</div><p class="lede">Where SEASØNS began.</p></div>
+  <div><p class="kicker">Vancouver · 2006 to 2008</p><h1 class="orig">The originals</h1><div class="circles small" aria-hidden="true">{circles}</div><p class="lede">SEASONS, the first time around.</p></div>
 </div>
 <section class="story" aria-labelledby="s1"><h2 id="s1">The story</h2>
 <p>SEASONS was written, played, produced, recorded, mixed and designed alone in a Vancouver apartment between 2006 and 2008, while falling in love. Fifty-seven songs across one year, in four seasons.</p>
 <p>It came out in 2008 as Scott Valentine Presents: five discs, one CD for each season, plus a DVD short film, Seasons: A Film Journey, that told the story with one song from each season.</p>
 <p class="seed">With a manager on board came a website and a song a week for a year. Free downloads went out on little cards embedded with seeds, each with a QR code: plant the card, keep the song. Radio stations picked it up, and the walk around Vancouver handing them out became a video.</p>
-<p>In 2019 the four seasons were remastered and released as Scotty Tuesday. The five-disc sets are collector's items now. Today BODHI X is singing these songs again: <a href="/seasons/">enter SEASØNS</a>.</p>
+<p>In 2019 the four seasons were remastered and released as Scotty Tuesday. The five-disc sets are collector's items now.</p>
 </section>
 <section aria-labelledby="s2"><h2 id="s2">The original masters</h2>
 <div class="album">
@@ -347,7 +347,7 @@ rooms.append(dict(
 <section class="story" aria-labelledby="s1"><h2 id="s1">The story</h2>
 <p>After Black Hat Villain came a move to Vancouver, a job in marketing, and a long stretch with the music packed away. The songs kept coming anyway.</p>
 <p>Unreleased Gems gathers forty-eight of them: pre-production demos and songs that were lost, forgotten, cut from earlier records or never funded. Some were made in a studio, some were caught on the spot. Most are solo, with a few friends along the way.</p>
-<p>Many are early takes of SEASØNS songs, the same ones BODHI X is singing again now: Watch It Grow, Cheerleader, Jukebox, Freak In You, Rewind, Believe In This. There are more still to add.</p>
+<p>Many are early takes of SEASONS songs: Watch It Grow, Cheerleader, Jukebox, Freak In You, Rewind, Believe In This. There are more still to add.</p>
 </section>
 <section aria-labelledby="s2"><h2 id="s2">Listen</h2>
 {album_block(cov_g, "Unreleased Gems", "48 songs · and counting", 975750124, "Unreleased Gems", "ffffff", "d9602a", gems, collapse=12, room=("The marriage years","/the-marriage-years/"), not_original=True, btns=btn(BC+"/album/unreleased-gems","Unreleased Gems on Bandcamp","bandcamp",hot=True))}

@@ -2,7 +2,7 @@
    One player for the whole site. Play an album from any room and it loads into the dock at the
    bottom of the screen. While the dock is loaded, links inside the site swap the page content
    instead of reloading, so the music keeps playing from page to page.
-   The SEASØNS room runs its own drawing code, so while the dock is playing it opens inside a frame. */
+   The older room runs its own drawing code, so while the dock is playing it opens inside a frame. */
 (function () {
   "use strict";
   var inFrame = window.top !== window.self;
@@ -16,7 +16,7 @@
     return true;
   }
 
-  /* Inside the SEASØNS frame: hand every site link to the page around it. */
+  /* Inside the older frame: hand every site link to the page around it. */
   if (inFrame) {
     document.addEventListener("click", function (e) {
       var a = e.target.closest && e.target.closest("a");

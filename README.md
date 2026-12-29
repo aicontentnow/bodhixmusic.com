@@ -19,14 +19,13 @@ The home for BODHI X's musical life. Static site on GitHub Pages: plain HTML and
 | Path | What |
 |---|---|
 | `index.html` | Home: Unmasking, see above. The older home is in the git history before the swap |
-| `seasons/index.html` | The SEASØNS room: the code-drawn branch ring, wind, winding the year, Today and Whole year. Share-safe: no audio, no lyrics, no dates |
 | `404.html` | Page not found |
 | `assets/tokens/tokens.css` | Brand tokens, copied from the brand repo (`tokens/tokens.css`) |
 | `assets/css/bodhix.css` | Brand components, class prefix `bx-`, copied from the brand repo (`components/bodhix.css`) |
 | `assets/css/site.css` | This site's page layout only |
 | `assets/fonts/` | Inter variable (optical size and weight), from the brand repo, with its licence |
 | `assets/marks/` | Favicon, year rings, wordmarks, from the brand repo |
-| `assets/img/` | Web-size covers (600 and 1200 px) from SEASØNS / 00_Album / Cover, and the share images |
+| `assets/img/` | Web-size covers (600 and 1200 px) and the share images |
 | `CNAME` | The custom domain. Do not delete it |
 
 ## Rules for every change
@@ -35,7 +34,6 @@ The home for BODHI X's musical life. Static site on GitHub Pages: plain HTML and
 - No dates on screen (decision 17). "Coming soon" and "Out now" instead.
 - Never Bodhi's face, no photos of him.
 - The spine only: paper, ink, the four season colours, Inter Display Light caps, the ring. The site never warms through the year.
-- BODHI X in caps. SEASØNS with the Ø where it is read, plain letters in URLs and file names. No em dashes.
 - Season-coloured text under 24 px uses the `-text` shades (`bx-spring`, `bx-summer`, `bx-autumn`, `bx-winter`).
 
 ## How to update a page
@@ -53,14 +51,7 @@ git push
 
 If the brand system changes, copy the new `tokens.css`, `bodhix.css`, fonts or marks from the brand repo into `assets/`. Do not retype values.
 
-## How a new song gets added
-
-On the home page and in the room's Notes, each song is a `bx-song` row (`SPRING 02`, the title, then "Soon" or "Out now").
-
-1. Before release: the row reads Soon, with no date.
-2. On release day: change "Soon" to "Out now", give its dot the season class (`bx-dot spring`), and link the title to the song's listening links.
-3. Audio on the site only from release day, and only if Bodhi asks. The prototype's player and timed lyrics live in the private prototype (claude.ai/artifact/A8D9aTuwSb6Yx89FyMjQYz) and can be switched on here per song: set `PUBLIC` to false only for released songs.
-4. In `seasons/index.html`, the release marks on the ring light automatically from the release calendar in the code (`RAW`); song titles sit in `TITLES`.
+## Rooms
 
 New era rooms (Heavy Sun, The Next T-Shirt, the originals, the marriage years, after, now) follow the Design System's eras.md: one mark, one accent colour, its own page at `/<room>/`. Do not open a room until Bodhi does.
 
@@ -84,7 +75,7 @@ The domain is registered at Spaceship (registered to 2027-10-29). Records in Spa
 
 ## Defaults taken at launch (Bodhi can change any)
 
-- Albums are sections (bodhixmusic.com/seasons), not subdomains.
+- Albums are sections, not subdomains.
 - No audio before release day.
 - No dates on screen.
 - The ring is drawn in code.
@@ -94,7 +85,7 @@ The domain is registered at Spaceship (registered to 2027-10-29). Records in Spa
 
 ## Room pages
 
-Each older era can have its own room page at `/<room>/` that looks like that era's album, not like the calm home page. The home page stays in the SEASØNS spine look; the room is where the album's own style lives. Every room page keeps the BODHI X strip at the top (ring and BODHI X, linking home) and a "Back to BODHI X" link at the bottom.
+Each older era can have its own room page at `/<room>/` that looks like that era's album, not like the calm home page. The room is where the album's own style lives. Every room page keeps the BODHI X strip at the top (ring and BODHI X, linking home) and a "Back to BODHI X" link at the bottom.
 
 - `/black-hat-villain/`: dark brick, bone white, blood red, Oswald and Special Elite (fonts self-hosted in `assets/rooms/black-hat-villain/` with their licences). My Generation cover, story, Bandcamp player, line-up, links to Bandcamp and youtube.com/@TheBlackHatNation.
 
@@ -108,13 +99,5 @@ One player for the whole site. Every album in a room has a Play button; it loads
 
 - Every page loads `/assets/js/dock.js` in its head. A new page needs that one line and nothing else.
 - A Play button is any element with `class="play-album"` and `data-album` (the Bandcamp album id), `data-title`, `data-room`, `data-room-href`, `data-cover`.
-- Pages with their own scripts must carry `<meta name="bx-isolate" content="1">` (the SEASØNS room does). While the player is loaded they open inside a frame above the bar, so their code never mixes with the player. Their site links still go through the player.
+- Pages with their own scripts must carry `<meta name="bx-isolate" content="1">`. While the player is loaded they open inside a frame above the bar, so their code never mixes with the player. Their site links still go through the player.
 - With the player closed, the site behaves like plain pages.
-- When SEASØNS songs go public, the SEASØNS room's own audio should pause the bar (or play through it). Decide then.
-
-## Pre-save and Listen button (Watch You Grow)
-
-Two copies, both hidden now: under Enter SEASØNS on the home page (`index.html`) and in the SEASØNS notes (`seasons/index.html`), each a `<p class="presave-wrap" data-presave hidden>`.
-- **When the HyperFollow link exists (after the DistroKid upload, by Dec 17):** put the link in both `href=""` and delete `hidden` from both.
-- **Release day (Fri Mar 19, 2027):** change both labels from "Pre-save Watch You Grow" to "Listen to Watch You Grow". The HyperFollow link stays the same; it turns into store buttons by itself.
-- Later: Spotify and Apple artist pages go in the Follow list once they exist (icons are ready in the sprite).
